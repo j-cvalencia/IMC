@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+  user-select: none;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(90deg, #1b2c55, #3d85a9, #63cac8, #b8edff);
+  width: 100%;
+  min-height: 100vh;
+  padding: 10px;
+  font-size: 30px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.8em;
+  color: #111;
+}
+
+form {
+  width: 450px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+label {
+  margin: 5px 0;
+  font-size: 1em;
+  color: #222;
+}
+
+input {
+  width: 100%;
+  margin-bottom: 20px;
+  min-height: 50px;
+  font-size: 0.7em;
+  padding: 0;
+  border: none;
+  border-bottom: 1px solid #555;
+  outline: none;
+  color: #555;
+  text-align: center;
+}
+
+button {
+  padding: 15px;
+  font-size: 0.8em;
+  cursor: pointer;
+  border: none;
+  background: linear-gradient(to top, #1b2c55, #3d85a9);
+  border-radius: 15px;
+  color: black;
+  transition: color 0.5s;
+}
+button:hover {
+  color: white;
+}
+
+p {
+  margin: 0;
+  text-align: center;
+  font-size: 1.3em;
+  color: #222;
+}
+
+@media screen and (max-width: 450px) {
+  form {
+    width: 100%;
+  }
+
+  p {
+    text-align: center;
+    font-size: 1em;
+    color: #222;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  form {
+    width: 800px;
+  }
+
+  input {
+    margin-bottom: 50px;
+  }
+
+  body {
+    font-size: 35px;
+  }
+}
+
+@media screen and (min-width: 2560px) {
+  form {
+    width: 1200px;
+  }
+
+  input {
+    margin-bottom: 70px;
+  }
+
+  body {
+    font-size: 55px;
+  }
+}
